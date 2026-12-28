@@ -1,0 +1,14 @@
+# Local disk image and checksum source — distribute separately.
+*.img
+
+# Local maintenance credentials.
+维护账户.txt
+
+# Generated caches and compiled classes.
+__pycache__/
+*.py[cod]
+classes/
+
+# OS metadata.
+Thumbs.db
+.DS_Store

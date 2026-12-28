@@ -1,0 +1,54 @@
+
+xwininfo: Window id: 0x1ff (the root window) (has no name)
+
+  Root window id: 0x1ff (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     1 child:
+     0x200001 "MCTest": ()  178x178+0+0  +0+0
+        1 child:
+        0x200002 (has no name): ()  50x50+10+10  +12+12
+
+     0x400003 "hud.py": ("hud.py" "Hud.py")  480x21+0+0  +0+0
+
+xwininfo: Window id: 0x1ff (the root window) (has no name)
+
+  Root window id: 0x1ff (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     3 children:
+     0x400003 "hud.py": ("hud.py" "Hud.py")  480x21+0+0  +0+0
+        1 child:
+        0x400004 (has no name): ()  1x1+-1+-1  +-1+-1
+     0x400001 "hud.py": ("hud.py" "")  10x10+10+10  +10+10
+     0x200001 "MCTest": ()  178x178+0+0  +0+0
+        1 child:
+        0x200002 (has no name): ()  50x50+10+10  +12+12
+
+total 0
+-rw------- 1 pcltest pcltest 0 Dec 28 19:09 hide
+    state 0x0, keycode 76 (keysym 0xffc7, F10), same_screen YES,
+    state 0x0, keycode 9 (keysym 0xff1b, Escape), same_screen YES,
+    state 0x0, keycode 9 (keysym 0xff1b, Escape), same_screen YES,
+    state 0x0, keycode 76 (keysym 0xffc7, F10), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+    state 0x0, keycode 96 (keysym 0xffc9, F12), same_screen YES,
+PASS F10 generated Escape, F12 disabled HUD (ARM64 Xvfb)

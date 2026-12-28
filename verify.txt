@@ -1,0 +1,19 @@
+PASS MBR, 16 MiB partition offset, eGON SPL checksum, FIT and board U-Boot
+PASS ext4 magic
+PASS /boot/boot.scr
+PASS /boot/sun50i-h5-quark-n-atom.dtb
+PASS /opt/mclos/panel.jar
+PASS /opt/mclos/lib/liblwjgl.so
+PASS /usr/local/bin/portablemc
+PASS /usr/local/sbin/atom-mirror
+PASS /usr/lib/firmware/rtw88/rtw8821c_fw.bin
+PASS /etc/ssl/certs/java/cacerts
+PASS /usr/local/bin/mclos-session
+PASS /etc/systemd/system/mclos.target
+PASS /etc/sysctl.d/90-mclos.conf
+PASS /usr/lib/aarch64-linux-gnu/dri/lima_dri.so
+PASS /opt/mclos/game.py
+PASS /opt/mclos/launcher.py
+PASS clean player profile / no fixture / no expansion marker
+PASS matching launcher source
+SHA256 99a3caf113c26579a84878a1b99588415bcc1830792946ab7f54d7ec0dee8ff3  MCLOS-H5-Atom.img

@@ -1,0 +1,14 @@
+Catalog IDs 936 ['old_alpha', 'old_beta', 'release', 'snapshot']
+Timezone validation OK
+32 concurrent worker threads, SHA-1, 64 files, warm cache OK
+Wi-Fi stdin OK
+Wi-Fi scan parsing OK
+Mock Microsoft device flow OK
+HTTPS catalog 936
+HTTPS metadata 1.8.9 33 Java 8 LWJGL3 False
+HTTPS metadata 1.7.10 31 Java 8 LWJGL3 False
+HTTPS metadata 1.12.2 35 Java 8 LWJGL3 False
+HTTPS metadata 1.16.5 43 Java 8 LWJGL3 True
+HTTPS metadata 1.21.1 58 Java 21 LWJGL3 True
+HTTPS metadata 26.4.1 69 Java 25 LWJGL3 True
+HTTPS metadata rd-132211 8 Java 8 LWJGL3 False

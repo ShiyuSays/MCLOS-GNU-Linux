@@ -1,0 +1,40 @@
+Image Name:   MCLOS H5
+Created:      Mon Dec 28 18:54:28 2026
+Image Type:   AArch64 Linux Script (uncompressed)
+Data Size:    701 Bytes = 0.68 KiB = 0.00 MiB
+Load Address: 00000000
+Entry Point:  00000000
+Contents:
+   Image 0: 693 Bytes = 0.68 KiB = 0.00 MiB
+portablemc 5.0.6
+1.3G	root
+e2fsck 1.47.0 (5-Feb-2023)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+MCLOS: 35804/130048 files (0.1% non-contiguous), 337203/520192 blocks
+Checking that no-one is using this disk right now ... OK
+
+Disk MCLOS-H5-Atom.img: 2 GiB, 2147483648 bytes, 4194304 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+>>> Script header accepted.
+>>> Created a new DOS (MBR) disklabel with disk identifier 0x6914db9a.
+MCLOS-H5-Atom.img1: Created a new partition 1 of type 'Linux' and of size 2 GiB.
+MCLOS-H5-Atom.img2: Done.
+
+New situation:
+Disklabel type: dos
+Disk identifier: 0x6914db9a
+
+Device             Boot Start     End Sectors Size Id Type
+MCLOS-H5-Atom.img1 *    32768 4194303 4161536   2G 83 Linux
+
+The partition table has been altered.
+Syncing disks.
+MCLOS-H5-Atom.img:
+No errors detected.

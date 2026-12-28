@@ -1,0 +1,1172 @@
+[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd034]
+[    0.000000] Linux version 6.12.117+deb13-arm64 (debian-kernel@lists.debian.org) (aarch64-linux-gnu-gcc-14 (Debian 14.2.0-19) 14.2.0, GNU ld (GNU Binutils for Debian) 2.44) #1 SMP Debian 6.12.117-1 (2026-11-12)
+[    0.000000] KASLR enabled
+[    0.000000] random: crng init done
+[    0.000000] Machine model: linux,dummy-virt
+[    0.000000] efi: UEFI not found.
+[    0.000000] OF: reserved mem: Reserved memory: No reserved-memory node in the DT
+[    0.000000] NUMA: Faking a node at [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000] NODE_DATA(0) allocated [mem 0x7fdfd400-0x7fe00b3f]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA      [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000]   DMA32    empty
+[    0.000000]   Normal   empty
+[    0.000000]   Device   empty
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000040000000-0x000000007fffffff]
+[    0.000000] cma: Reserved 64 MiB at 0x000000007ac00000 on node -1
+[    0.000000] psci: probing for conduit method from DT.
+[    0.000000] psci: PSCIv1.1 detected in firmware.
+[    0.000000] psci: Using standard PSCI v0.2 function IDs
+[    0.000000] psci: Trusted OS migration not required
+[    0.000000] psci: SMC Calling Convention v1.0
+[    0.000000] percpu: Embedded 34 pages/cpu s101528 r8192 d29544 u139264
+[    0.000000] Detected VIPT I-cache on CPU0
+[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+[    0.000000] CPU features: detected: ARM erratum 843419
+[    0.000000] CPU features: detected: ARM erratum 845719
+[    0.000000] alternatives: applying boot alternatives
+[    0.000000] Kernel command line: root=LABEL=MCLOS transparent_hugepage=never rootflags=noatime rw rootwait rootfstype=ext4 console=ttyAMA0,115200 systemd.show_status=1
+[    0.000000] Dentry cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 65536 (order: 7, 524288 bytes, linear)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 262144
+[    0.000000] Policy zone: DMA
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] software IO TLB: SWIOTLB bounce buffer size adjusted to 1MB
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: mapped [mem 0x000000007aa80000-0x000000007ab80000] (1MB)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 50750 entries in 200 pages
+[    0.000000] ftrace: allocated 200 pages with 3 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=512 to nr_cpu_ids=4.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] RCU Tasks Rude: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] RCU Tasks Trace: Setting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+[    0.000000] Root IRQ handler: gic_handle_irq
+[    0.000000] GICv2m: range[mem 0x08020000-0x08020fff], SPI[80:143]
+[    0.000000] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.000000] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.000000] arch_timer: cp15 timer(s) running at 62.50MHz (virt).
+[    0.000000] clocksource: arch_sys_counter: mask: 0x1ffffffffffffff max_cycles: 0x1cd42e208c, max_idle_ns: 881590405314 ns
+[    0.000041] sched_clock: 57 bits at 63MHz, resolution 16ns, wraps every 4398046511096ns
+[    0.007512] Console: colour dummy device 80x25
+[    0.009713] Calibrating delay loop (skipped), value calculated using timer frequency.. 125.00 BogoMIPS (lpj=250000)
+[    0.009825] pid_max: default: 32768 minimum: 301
+[    0.011018] LSM: initializing lsm=lockdown,capability,landlock,yama,apparmor,tomoyo,bpf,ipe,ima,evm
+[    0.012767] landlock: Up and running.
+[    0.012789] Yama: disabled by default; enable with sysctl kernel.yama.*
+[    0.017363] AppArmor: AppArmor initialized
+[    0.018999] TOMOYO Linux initialized
+[    0.029276] LSM support for eBPF active
+[    0.033057] Mount-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.033098] Mountpoint-cache hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.066894] rcu: Hierarchical SRCU implementation.
+[    0.066935] rcu: 	Max phase no-delay instances is 1000.
+[    0.068240] Timer migration: 1 hierarchy levels; 8 children per group; 1 crossnode level
+[    0.072569] EFI services will not be available.
+[    0.074306] smp: Bringing up secondary CPUs ...
+[    0.076972] Detected VIPT I-cache on CPU1
+[    0.077690] CPU1: Booted secondary processor 0x0000000001 [0x410fd034]
+[    0.081341] Detected VIPT I-cache on CPU2
+[    0.081482] CPU2: Booted secondary processor 0x0000000002 [0x410fd034]
+[    0.082761] Detected VIPT I-cache on CPU3
+[    0.082902] CPU3: Booted secondary processor 0x0000000003 [0x410fd034]
+[    0.083288] smp: Brought up 1 node, 4 CPUs
+[    0.083309] SMP: Total of 4 processors activated.
+[    0.083331] CPU: All CPU(s) started at EL1
+[    0.083498] CPU features: detected: 32-bit EL0 Support
+[    0.083509] CPU features: detected: 32-bit EL1 Support
+[    0.083568] CPU features: detected: CRC32 instructions
+[    0.090475] alternatives: applying system-wide alternatives
+[    0.142077] node 0 deferred pages initialised in 12ms
+[    0.142962] Memory: 907584K/1048576K available (15744K kernel code, 3822K rwdata, 13988K rodata, 3136K init, 938K bss, 71396K reserved, 65536K cma-reserved)
+[    0.156420] devtmpfs: initialized
+[    0.176210] futex hash table entries: 1024 (order: 4, 65536 bytes, linear)
+[    0.178512] 2G module region forced by RANDOMIZE_MODULE_REGION_FULL
+[    0.178542] 0 pages in range for non-PLT usage
+[    0.178577] 514816 pages in range for PLT usage
+[    0.181430] pinctrl core: initialized pinctrl subsystem
+[    0.188693] DMI not present or invalid.
+[    0.244188] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.260115] DMA: preallocated 128 KiB GFP_KERNEL pool for atomic allocations
+[    0.260950] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+[    0.261400] DMA: preallocated 128 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    0.261632] audit: initializing netlink subsys (disabled)
+[    0.263199] audit: type=2000 audit(0.236:1): state=initialized audit_enabled=0 res=1
+[    0.267630] thermal_sys: Registered thermal governor 'fair_share'
+[    0.267656] thermal_sys: Registered thermal governor 'bang_bang'
+[    0.267666] thermal_sys: Registered thermal governor 'step_wise'
+[    0.267669] thermal_sys: Registered thermal governor 'user_space'
+[    0.267672] thermal_sys: Registered thermal governor 'power_allocator'
+[    0.268013] cpuidle: using governor ladder
+[    0.268207] cpuidle: using governor menu
+[    0.269022] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+[    0.269685] ASID allocator initialised with 32768 entries
+[    0.271953] Serial: AMBA PL011 UART driver
+[    0.300095] 9000000.pl011: ttyAMA0 at MMIO 0x9000000 (irq = 13, base_baud = 0) is a PL011 rev1
+[    0.301718] printk: legacy console [ttyAMA0] enabled
+[    0.320245] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    0.320551] HugeTLB: 0 KiB vmemmap can be freed for a 1.00 GiB page
+[    0.320751] HugeTLB: registered 32.0 MiB page size, pre-allocated 0 pages
+[    0.320813] HugeTLB: 0 KiB vmemmap can be freed for a 32.0 MiB page
+[    0.320866] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages
+[    0.320918] HugeTLB: 0 KiB vmemmap can be freed for a 2.00 MiB page
+[    0.320968] HugeTLB: registered 64.0 KiB page size, pre-allocated 0 pages
+[    0.321020] HugeTLB: 0 KiB vmemmap can be freed for a 64.0 KiB page
+[    0.330029] ACPI: Interpreter disabled.
+[    0.332511] iommu: Default domain type: Translated
+[    0.332611] iommu: DMA domain TLB invalidation policy: strict mode
+[    0.350462] pps_core: LinuxPPS API ver. 1 registered
+[    0.350583] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.350716] PTP clock support registered
+[    0.350905] EDAC MC: Ver: 3.0.0
+[    0.352476] scmi_core: SCMI protocol bus registered
+[    0.362362] NetLabel: Initializing
+[    0.362469] NetLabel:  domain hash size = 128
+[    0.362517] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    0.363383] NetLabel:  unlabeled traffic allowed by default
+[    0.364569] vgaarb: loaded
+[    0.366599] clocksource: Switched to clocksource arch_sys_counter
+[    0.375448] VFS: Disk quotas dquot_6.6.0
+[    0.375995] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    0.380798] AppArmor: AppArmor Filesystem Enabled
+[    0.381286] pnp: PnP ACPI: disabled
+[    0.409028] NET: Registered PF_INET protocol family
+[    0.410143] IP idents hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.458085] tcp_listen_portaddr_hash hash table entries: 512 (order: 1, 8192 bytes, linear)
+[    0.458357] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.458900] TCP established hash table entries: 8192 (order: 4, 65536 bytes, linear)
+[    0.459243] TCP bind hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    0.459439] TCP: Hash tables configured (established 8192 bind 8192)
+[    0.460814] MPTCP token hash table entries: 1024 (order: 3, 24576 bytes, linear)
+[    0.461196] UDP hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.461493] UDP-Lite hash table entries: 512 (order: 2, 16384 bytes, linear)
+[    0.462855] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.463251] NET: Registered PF_XDP protocol family
+[    0.463439] PCI: CLS 0 bytes, default 64
+[    0.464961] kvm [1]: HYP mode not available
+[    0.467856] Trying to unpack rootfs image as initramfs...
+[    0.468092] Initialise system trusted keyrings
+[    0.470219] Key type blacklist registered
+[    0.471537] workingset: timestamp_bits=42 max_order=18 bucket_order=0
+[    0.471770] zbud: loaded
+[    0.473393] fuse: init (API version 7.41)
+[    0.476678] integrity: Platform Keyring initialized
+[    0.476959] integrity: Machine keyring initialized
+[    0.524585] Key type asymmetric registered
+[    0.524828] Asymmetric key parser 'x509' registered
+[    0.803967] Freeing initrd memory: 10768K
+[    0.963585] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+[    0.964802] io scheduler mq-deadline registered
+[    0.981584] pl061_gpio 9030000.pl061: PL061 GPIO chip registered
+[    0.983337] ledtrig-cpu: registered to indicate activity on CPUs
+[    0.984030] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[    0.984860] pci-host-generic 4010000000.pcie: host bridge /pcie@10000000 ranges:
+[    0.985684] pci-host-generic 4010000000.pcie:       IO 0x003eff0000..0x003effffff -> 0x0000000000
+[    0.986209] pci-host-generic 4010000000.pcie:      MEM 0x0010000000..0x003efeffff -> 0x0010000000
+[    0.986762] pci-host-generic 4010000000.pcie:      MEM 0x8000000000..0xffffffffff -> 0x8000000000
+[    0.987360] pci-host-generic 4010000000.pcie: Memory resource size exceeds max for 32 bits
+[    0.987875] pci-host-generic 4010000000.pcie: ECAM at [mem 0x4010000000-0x401fffffff] for [bus 00-ff]
+[    0.989100] pci-host-generic 4010000000.pcie: PCI host bridge to bus 0000:00
+[    0.989449] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.989556] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.989638] pci_bus 0000:00: root bus resource [mem 0x10000000-0x3efeffff]
+[    0.989699] pci_bus 0000:00: root bus resource [mem 0x8000000000-0xffffffffff]
+[    0.991332] pci 0000:00:00.0: [1b36:0008] type 00 class 0x060000 conventional PCI endpoint
+[    0.995428] pci 0000:00:01.0: [1af4:1050] type 00 class 0x038000 conventional PCI endpoint
+[    0.995714] pci 0000:00:01.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.995839] pci 0000:00:01.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.996293] pci 0000:00:02.0: [1af4:1052] type 00 class 0x090000 conventional PCI endpoint
+[    0.996409] pci 0000:00:02.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.996476] pci 0000:00:02.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.996748] pci 0000:00:03.0: [1af4:1052] type 00 class 0x098000 conventional PCI endpoint
+[    0.996851] pci 0000:00:03.0: BAR 1 [mem 0x00000000-0x00000fff]
+[    0.996917] pci 0000:00:03.0: BAR 4 [mem 0x00000000-0x00003fff 64bit pref]
+[    0.999079] pci 0000:00:01.0: BAR 4 [mem 0x8000000000-0x8000003fff 64bit pref]: assigned
+[    0.999384] pci 0000:00:02.0: BAR 4 [mem 0x8000004000-0x8000007fff 64bit pref]: assigned
+[    0.999493] pci 0000:00:03.0: BAR 4 [mem 0x8000008000-0x800000bfff 64bit pref]: assigned
+[    0.999579] pci 0000:00:01.0: BAR 1 [mem 0x10000000-0x10000fff]: assigned
+[    0.999658] pci 0000:00:02.0: BAR 1 [mem 0x10001000-0x10001fff]: assigned
+[    0.999726] pci 0000:00:03.0: BAR 1 [mem 0x10002000-0x10002fff]: assigned
+[    0.999970] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    1.000035] pci_bus 0000:00: resource 5 [mem 0x10000000-0x3efeffff]
+[    1.000091] pci_bus 0000:00: resource 6 [mem 0x8000000000-0xffffffffff]
+[    1.016358] virtio-pci 0000:00:01.0: enabling device (0000 -> 0002)
+[    1.019599] virtio-pci 0000:00:02.0: enabling device (0000 -> 0002)
+[    1.020880] virtio-pci 0000:00:03.0: enabling device (0000 -> 0002)
+[    1.024053] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.028462] Serial: AMBA driver
+[    1.029050] msm_serial: driver initialized
+[    1.029259] SuperH (H)SCI(F) driver initialized
+[    1.036228] mousedev: PS/2 mouse device common for all mice
+[    1.041374] rtc-pl031 9010000.pl031: registered as rtc0
+[    1.042014] rtc-pl031 9010000.pl031: setting system clock to 2026-12-28T10:55:38 UTC (1798455338)
+[    1.052482] hw perfevents: enabled with armv8_pmuv3 PMU driver, 7 (0,8000003f) counters available
+[    1.056306] NET: Registered PF_INET6 protocol family
+[    1.180504] Segment Routing with IPv6
+[    1.180859] In-situ OAM (IOAM) with IPv6
+[    1.181335] mip6: Mobile IPv6
+[    1.181571] NET: Registered PF_PACKET protocol family
+[    1.182149] mpls_gso: MPLS GSO support
+[    1.196567] registered taskstats version 1
+[    1.199386] Loading compiled-in X.509 certificates
+[    1.278638] Loaded X.509 cert 'Build time autogenerated kernel key: 2fc8a82867c0598eba9dc6f69627471209c11e97'
+[    1.292497] Demotion targets for Node 0: null
+[    1.293865] Key type .fscrypt registered
+[    1.293957] Key type fscrypt-provisioning registered
+[    1.857418] Key type encrypted registered
+[    1.857582] AppArmor: AppArmor sha256 policy hashing enabled
+[    1.858162] ima: No TPM chip found, activating TPM-bypass!
+[    1.858284] ima: Allocated hash algorithm: sha256
+[    1.860143] ima: No architecture policies found
+[    1.860863] evm: Initialising EVM extended attributes:
+[    1.860947] evm: security.selinux
+[    1.861010] evm: security.SMACK64 (disabled)
+[    1.861055] evm: security.SMACK64EXEC (disabled)
+[    1.861095] evm: security.SMACK64TRANSMUTE (disabled)
+[    1.861136] evm: security.SMACK64MMAP (disabled)
+[    1.861173] evm: security.apparmor
+[    1.861203] evm: security.ima
+[    1.861229] evm: security.capability
+[    1.861268] evm: HMAC attrs: 0x1
+[    2.055014] clk: Disabling unused clocks
+[    2.055369] PM: genpd: Disabling unused power domains
+[    2.207654] Freeing unused kernel memory: 3136K
+[    2.228840] Checked W+X mappings: passed, no W+X pages found
+[    2.229649] Run /init as init process
+Loading, please wait...
+Starting systemd-udevd version 257.13-1~deb13u1
+[    5.807970] virtio_blk virtio3: 1/0/0 default/read/poll queues
+[    5.815059] virtio_blk virtio3: [vda] 196608 512-byte logical blocks (101 MB/96.0 MiB)
+[    5.829953] virtio_blk virtio4: 1/0/0 default/read/poll queues
+[    5.831552] virtio_blk virtio4: [vdb] 4194304 512-byte logical blocks (2.15 GB/2.00 GiB)
+[    5.834042]  vdb: vdb1
+Begin: Loading essential drivers ... done.
+Begin: Running /scripts/init-premount ... done.
+Begin: Mounting root file system ... Begin: Running /scripts/local-top ... done.
+Begin: Running /scripts/local-premount ... done.
+Warning: fsck not present, so skipping root file system
+[    7.167815] EXT4-fs (vdb1): mounted filesystem 5026ecf4-e6d5-4d3d-9715-5021918ee0ef r/w with ordered data mode. Quota mode: none.
+done.
+Begin: Running /scripts/local-bottom ... done.
+Begin: Running /scripts/init-bottom ... done.
+[    7.517642] Not activating Mandatory Access Control as /sbin/tomoyo-init does not exist.
+[    8.385305] systemd[1]: Inserted module 'autofs4'
+[!p]104[    8.628351] systemd[1]: systemd 257.13-1~deb13u1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LIBFDISK +PCRE2 +PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTF -XKBCOMMON -UTMP +SYSVINIT +LIBARCHIVE)
+[    8.628867] systemd[1]: Detected virtualization qemu.
+[    8.629199] systemd[1]: Detected architecture arm64.
+
+Welcome to MCLOS 1.0 GNU/Linux (Quark-N H5)!
+
+[    8.642095] systemd[1]: Hostname set to <mclos>.
+[    8.646734] systemd[1]: Initializing machine ID from random generator.
+[    9.632055] systemd[1]: bpf-restrict-fs: LSM BPF program attached
+[   11.320561] systemd[1]: Queued start job for default target mclos.target.
+[   11.509188] systemd[1]: Created slice system-getty.slice - Slice /system/getty.
+[  OK  ] Created slice system-getty.slice - Slice /system/getty.
+[   11.528861] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[  OK  ] Created slice system-modprobe.slice - Slice /system/modprobe.
+[   11.537588] systemd[1]: Created slice system-serial\x2dgetty.slice - Slice /system/serial-getty.
+[  OK  ] Created slice system-serial\x2dget…slice - Slice /system/serial-getty.
+[   11.545979] systemd[1]: Created slice user.slice - User and Session Slice.
+[  OK  ] Created slice user.slice - User and Session Slice.
+[   11.549882] systemd[1]: Started systemd-ask-password-console.path - Dispatch Password Requests to Console Directory Watch.
+[  OK  ] Started systemd-ask-password-conso…equests to Console Directory Watch.
+[   11.553150] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[  OK  ] Started systemd-ask-password-wall.…d Requests to Wall Directory Watch.
+[   11.561433] systemd[1]: Set up automount proc-sys-fs-binfmt_misc.automount - Arbitrary Executable File Formats File System Automount Point.
+[  OK  ] Set up automount proc-sys-fs-binfm…ormats File System Automount Point.
+[   11.564451] systemd[1]: Expecting device dev-ttyAMA0.device - /dev/ttyAMA0...
+         Expecting device dev-ttyAMA0.device - /dev/ttyAMA0...
+[   11.566070] systemd[1]: Reached target paths.target - Path Units.
+[  OK  ] Reached target paths.target - Path Units.
+[   11.567563] systemd[1]: Reached target remote-fs.target - Remote File Systems.
+[  OK  ] Reached target remote-fs.target - Remote File Systems.
+[   11.568623] systemd[1]: Reached target slices.target - Slice Units.
+[  OK  ] Reached target slices.target - Slice Units.
+[   11.569681] systemd[1]: Reached target swap.target - Swaps.
+[  OK  ] Reached target swap.target - Swaps.
+[   11.581271] systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[  OK  ] Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[   11.584620] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[  OK  ] Listening on systemd-initctl.socke…- initctl Compatibility Named Pipe.
+[   11.588602] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[  OK  ] Listening on systemd-journald-dev-…socket - Journal Socket (/dev/log).
+[   11.592457] systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[  OK  ] Listening on systemd-journald.socket - Journal Sockets.
+[   11.594660] systemd[1]: systemd-pcrextend.socket - TPM PCR Measurements skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.595257] systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy skipped, unmet condition check ConditionSecurity=measured-uki
+[   11.597423] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[  OK  ] Listening on systemd-udevd-control.socket - udev Control Socket.
+[   11.600546] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[  OK  ] Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[   11.632205] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+         Mounting dev-hugepages.mount - Huge Pages File System...
+[   11.652789] systemd[1]: Mounting dev-mqueue.mount - POSIX Message Queue File System...
+         Mounting dev-mqueue.mount - POSIX Message Queue File System...
+[   11.681992] systemd[1]: Mounting run-lock.mount - Legacy Locks Directory /run/lock...
+         Mounting run-lock.mount - Legacy Locks Directory /run/lock...
+[   11.729124] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+         Mounting sys-kernel-debug.mount - Kernel Debug File System...
+[   11.824114] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+         Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[   11.983979] systemd[1]: Mounting tmp.mount - Temporary Directory /tmp...
+         Mounting tmp.mount - Temporary Directory /tmp...
+[   12.113661] systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+         Starting kmod-static-nodes.service…eate List of Static Device Nodes...
+[   12.205831] systemd[1]: Starting modprobe@configfs.service - Load Kernel Module configfs...
+         Starting modprobe@configfs.service - Load Kernel Module configfs...
+[   12.341832] systemd[1]: Starting modprobe@drm.service - Load Kernel Module drm...
+         Starting modprobe@drm.service - Load Kernel Module drm...
+[   12.441455] systemd[1]: Starting modprobe@efi_pstore.service - Load Kernel Module efi_pstore...
+         Starting modprobe@efi_pstore.servi… - Load Kernel Module efi_pstore...
+[   12.543544] systemd[1]: Starting modprobe@fuse.service - Load Kernel Module fuse...
+         Starting modprobe@fuse.service - Load Kernel Module fuse...
+[   12.545126] systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   12.733719] systemd[1]: Starting systemd-journald.service - Journal Service...
+         Starting systemd-journald.service - Journal Service...
+[   12.908483] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+         Starting systemd-modules-load.service - Load Kernel Modules...
+[   12.915183] systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement skipped, unmet condition check ConditionSecurity=measured-uki
+[   12.987570] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+         Starting systemd-remount-fs.servic…unt Root and Kernel File Systems...
+[   12.991501] systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[   13.037377] systemd[1]: Starting systemd-udev-load-credentials.service - Load udev Rules from Credentials...
+         Starting systemd-udev-load-credent…Load udev Rules from Credentials...
+[   13.153691] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+         Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[   13.541382] systemd[1]: Mounted dev-hugepages.mount - Huge Pages File System.
+[  OK  ] Mounted dev-hugepages.mount - Huge Pages File System.
+[   13.555002] systemd[1]: Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[  OK  ] Mounted dev-mqueue.mount - POSIX Message Queue File System.
+[   13.573879] systemd[1]: Mounted run-lock.mount - Legacy Locks Directory /run/lock.
+[  OK  ] Mounted run-lock.mount - Legacy Locks Directory /run/lock.
+[   13.594063] systemd[1]: Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[  OK  ] Mounted sys-kernel-debug.mount - Kernel Debug File System.
+[   13.608169] systemd[1]: Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[  OK  ] Mounted sys-kernel-tracing.mount - Kernel Trace File System.
+[   13.620882] systemd[1]: Mounted tmp.mount - Temporary Directory /tmp.
+[  OK  ] Mounted tmp.mount - Temporary Directory /tmp.
+[   13.646161] systemd[1]: Finished kmod-static-nodes.service - Create List of Static Device Nodes.
+[  OK  ] Finished kmod-static-nodes.service…Create List of Static Device Nodes.
+[   13.684175] systemd[1]: modprobe@configfs.service: Deactivated successfully.
+[   13.708235] systemd[1]: Finished modprobe@configfs.service - Load Kernel Module configfs.
+[  OK  ] Finished modprobe@configfs.service - Load Kernel Module configfs.
+[   13.750991] systemd[1]: modprobe@drm.service: Deactivated successfully.
+[   13.758223] systemd[1]: Finished modprobe@drm.service - Load Kernel Module drm.
+[  OK  ] Finished modprobe@drm.service - Load Kernel Module drm.
+[   13.773870] systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.
+[   13.783593] systemd[1]: Finished modprobe@efi_pstore.service - Load Kernel Module efi_pstore.
+[  OK  ] Finished modprobe@efi_pstore.service - Load Kernel Module efi_pstore.
+[   13.812466] systemd[1]: modprobe@fuse.service: Deactivated successfully.
+[   13.833603] systemd[1]: Finished modprobe@fuse.service - Load Kernel Module fuse.
+[  OK  ] Finished modprobe@fuse.service - Load Kernel Module fuse.
+[   13.877414] systemd[1]: Finished systemd-remount-fs.service - Remount Root and Kernel File Systems.
+[  OK  ] Finished systemd-remount-fs.servic…mount Root and Kernel File Systems.
+[   13.923875] systemd[1]: Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+         Mounting sys-fs-fuse-connections.mount - FUSE Control File System...
+[   14.008239] systemd[1]: Mounting sys-kernel-config.mount - Kernel Configuration File System...
+         Mounting sys-kernel-config.mount - Kernel Configuration File System...
+[   14.029467] systemd[1]: systemd-hwdb-update.service - Rebuild Hardware Database skipped, no trigger condition checks were met.
+[   14.035506] systemd[1]: systemd-pstore.service - Platform Persistent Storage Archival skipped, unmet condition check ConditionDirectoryNotEmpty=/sys/fs/pstore
+[   14.135403] systemd[1]: Starting systemd-random-seed.service - Load/Save OS Random Seed...
+         Starting systemd-random-seed.service - Load/Save OS Random Seed...
+[   14.200980] systemd[1]: Starting systemd-tmpfiles-setup-dev-early.service - Create Static Device Nodes in /dev gracefully...
+         Starting systemd-tmpfiles-setup-de… Device Nodes in /dev gracefully...
+[   14.215174] systemd[1]: systemd-tpm2-setup.service - TPM SRK Setup skipped, unmet condition check ConditionSecurity=measured-uki
+[   14.389578] systemd[1]: Finished systemd-udev-load-credentials.service - Load udev Rules from Credentials.
+[  OK  ] Finished systemd-udev-load-credent…- Load udev Rules from Credentials.
+[   14.413954] systemd-journald[259]: Collecting audit messages is disabled.
+[   14.708746] usbcore: registered new interface driver usbfs
+[   14.709370] usbcore: registered new interface driver hub
+[   14.709716] usbcore: registered new device driver usb
+[   15.051837] systemd[1]: Finished systemd-random-seed.service - Load/Save OS Random Seed.
+[  OK  ] Finished systemd-random-seed.service - Load/Save OS Random Seed.
+[   15.118613] systemd[1]: Mounted sys-kernel-config.mount - Kernel Configuration File System.
+[  OK  ] Mounted sys-kernel-config.mount - Kernel Configuration File System.
+[   15.171439] systemd[1]: Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+[  OK  ] Mounted sys-fs-fuse-connections.mount - FUSE Control File System.
+[   15.434058] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[   15.440344] systemd[1]: Started systemd-journald.service - Journal Service.
+[  OK  ] Started systemd-journald.service - Journal Service.
+[   15.475108] Loaded X.509 cert 'benh@debian.org: 577e021cb980e0e820821ba7b54b4961b8b4fadf'
+[   15.476141] Loaded X.509 cert 'romain.perier@gmail.com: 3abbc6ec146e09d1b6016ab9d6cf71dd233f0328'
+[   15.476997] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[   15.477487] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+         Starting systemd-journal-flush.ser…sh Journal to Persistent Storage...
+[  OK  ] Finished systemd-tmpfiles-setup-de…ic Device Nodes in /dev gracefully.
+[   16.194197] usbcore: registered new interface driver rtw_8821cu
+         Starting systemd-sysusers.service - Create System Users...
+[   16.265072] hid: raw HID events driver (C) Jiri Kosina
+[   16.343287] usbcore: registered new interface driver usbhid
+[   16.343526] usbhid: USB HID core driver
+[   16.455799] systemd-journald[259]: Received client request to flush runtime journal.
+[   16.523075] UDC core: g_serial: couldn't find an available UDC
+[  OK  ] Finished systemd-journal-flush.ser…lush Journal to Persistent Storage.
+[  OK  ] Finished systemd-modules-load.service - Load Kernel Modules.
+         Starting systemd-sysctl.service - Apply Kernel Variables...
+[  OK  ] Finished systemd-sysusers.service - Create System Users.
+         Starting systemd-timesyncd.service - Network Time Synchronization...
+         Starting systemd-tmpfiles-setup-de…eate Static Device Nodes in /dev...
+[  OK  ] Finished systemd-sysctl.service - Apply Kernel Variables.
+[  OK  ] Finished systemd-tmpfiles-setup-de…Create Static Device Nodes in /dev.
+[  OK  ] Reached target local-fs-pre.target…Preparation for Local File Systems.
+[  OK  ] Reached target local-fs.target - Local File Systems.
+[  OK  ] Listening on systemd-sysext.socket… System Extension Image Management.
+         Starting systemd-binfmt.service - Set Up Additional Binary Formats...
+         Starting systemd-tmpfiles-setup.se…ate System Files and Directories...
+         Starting systemd-udevd.service - R…ager for Device Events and Files...
+[  OK  ] Started systemd-timesyncd.service - Network Time Synchronization.
+[  OK  ] Reached target time-set.target - System Time Set.
+         Mounting proc-sys-fs-binfmt_misc.m…cutable File Formats File System...
+[  OK  ] Mounted proc-sys-fs-binfmt_misc.mo…xecutable File Formats File System.
+[  OK  ] Finished systemd-binfmt.service - Set Up Additional Binary Formats.
+[  OK  ] Finished systemd-tmpfiles-setup.se…reate System Files and Directories.
+         Starting ldconfig.service - Rebuild Dynamic Linker Cache...
+         Starting systemd-journal-catalog-u…ervice - Rebuild Journal Catalog...
+[  OK  ] Started systemd-udevd.service - Ru…anager for Device Events and Files.
+[  OK  ] Listening on systemd-rfkill.socket…ll Switch Status /dev/rfkill Watch.
+[  OK  ] Finished systemd-journal-catalog-u….service - Rebuild Journal Catalog.
+[  OK  ] Finished systemd-udev-trigger.service - Coldplug All udev Devices.
+[  OK  ] Found device dev-ttyAMA0.device - /dev/ttyAMA0.
+[  OK  ] Finished ldconfig.service - Rebuild Dynamic Linker Cache.
+         Starting systemd-update-done.service - Update is Completed...
+[  OK  ] Finished systemd-update-done.service - Update is Completed.
+[  OK  ] Reached target sysinit.target - System Initialization.
+[  OK  ] Started e2scrub_all.timer - Period…Metadata Check for All Filesystems.
+[  OK  ] Started fstrim.timer - Discard unused filesystem blocks once a week.
+[  OK  ] Started systemd-tmpfiles-clean.tim…y Cleanup of Temporary Directories.
+[  OK  ] Reached target timers.target - Timer Units.
+[  OK  ] Listening on dbus.socket - D-Bus System Message Bus Socket.
+[  OK  ] Listening on systemd-hostnamed.socket - Hostname Service Socket.
+[  OK  ] Reached target sockets.target - Socket Units.
+[  OK  ] Reached target basic.target - Basic System.
+         Starting dbus.service - D-Bus System Message Bus...
+         Starting e2scrub_reap.service - Re…ne ext4 Metadata Check Snapshots...
+         Starting mclos-tune.service - H5 memory and storage policy...
+         Starting quark-grow.service - Expand Quark system partition once...
+         Starting systemd-logind.service - User Login Management...
+         Starting zramswap.service - Linux zramswap setup...
+[  OK  ] Started dbus.service - D-Bus System Message Bus.
+[  OK  ] Finished mclos-tune.service - H5 memory and storage policy.
+         Starting NetworkManager.service - Network Manager...
+         Starting wpa_supplicant.service - WPA supplicant...
+[  OK  ] Finished quark-grow.service - Expand Quark system partition once.
+[  OK  ] Finished e2scrub_reap.service - Re…line ext4 Metadata Check Snapshots.
+[   24.653081] zram: Added device: zram0
+[   24.692125] zram0: detected capacity change from 0 to 991088
+[  OK  ] Started wpa_supplicant.service - WPA supplicant.
+[   25.010211] Adding 495540k swap on /dev/zram0.  Priority:100 extents:1 across:495540k SS
+[  OK  ] Finished zramswap.service - Linux zramswap setup.
+[  OK  ] Started systemd-logind.service - User Login Management.
+         Starting systemd-hostnamed.service - Hostname Service...
+[   26.059057] input: QEMU Virtio Keyboard as /devices/platform/4010000000.pcie/pci0000:00/0000:00:02.0/virtio1/input/input0
+[   26.183821] input: QEMU Virtio Tablet as /devices/platform/4010000000.pcie/pci0000:00/0000:00:03.0/virtio2/input/input1
+[   26.241113] [drm] pci: virtio-gpu-pci detected at 0000:00:01.0
+[   26.241954] [drm] features: -virgl +edid -resource_blob -host_visible
+[   26.241990] [drm] features: -context_init
+[   26.252741] [drm] number of scanouts: 1
+[   26.252905] [drm] number of cap sets: 0
+[   26.273719] [drm] Initialized virtio_gpu 0.1.0 for 0000:00:01.0 on minor 0
+[   26.329809] input: gpio-keys as /devices/platform/gpio-keys/input/input2
+[   26.361411] Console: switching to colour frame buffer device 60x33
+[   26.369220] virtio-pci 0000:00:01.0: [drm] fb0: virtio_gpudrmfb frame buffer device
+[  OK  ] Started systemd-hostnamed.service - Hostname Service.
+         Starting NetworkManager-dispatcher…anager Script Dispatcher Service...
+[  OK  ] Started NetworkManager.service - Network Manager.
+[  OK  ] Reached target network.target - Network.
+         Starting systemd-user-sessions.service - Permit User Sessions...
+[  OK  ] Started NetworkManager-dispatcher.… Manager Script Dispatcher Service.
+[  OK  ] Finished systemd-user-sessions.service - Permit User Sessions.
+[  OK  ] Started getty@tty1.service - Getty on tty1.
+         Starting lightdm.service - Light Display Manager...
+[  OK  ] Started serial-getty@ttyAMA0.service - Serial Getty on ttyAMA0.
+[  OK  ] Reached target getty.target - Login Prompts.
+[  OK  ] Reached target multi-user.target - Multi-User System.
+         Starting mclos-zone.service - Select local time zone by public IP...
+[  OK  ] Started lightdm.service - Light Display Manager.
+[  OK  ] Reached target mclos.target - MCLOS console and game runtime.
+[!p]104[!p]104
+MCLOS 1.0 GNU/Linux aarch64 ttyAMA0
+mclos login: quark
+Password: 
+You are required to change your password immediately (administrator enforced).
+Changing password for quark.
+Current password: 
+New password: 
+Retype new password: 
+Linux mclos 6.12.117+deb13-arm64 #1 SMP Debian 6.12.117-1 (2026-11-12) aarch64
+MCLOS / Quark-N H5 + Atom
+quark@mclos:~$ echo *** | sudo -S -v; echo Q-$(echo DONE)
+[sudo] password for quark: Q-DONE
+cat /etc/os-release; free -m; df -h /; cat /proc/sys/vm/swappiness; systemctl --failed --no-pager; systemctl is-active NetworkManager lightdm zramswap systemd-timesyncd; loginctl list-sessions --no-pager; echo Q-$(echo DONE)
+quark@mclos:~$ cat /etc/os-release; free -m; df -h /; cat /proc/sys/vm/swappiness; systemctl --failed --no-pager; systemctl is-active NetworkManager lightdm zramswap systemd-timesyncd; loginctl list-sessions --no-pager; echo Q-$(echo DONE)
+NAME="MCLOS"
+PRETTY_NAME="MCLOS 1.0 GNU/Linux (Quark-N H5)"
+ID=mclos
+VERSION_ID=1.0
+VERSION="1.0"
+               total        used        free      shared  buff/cache   available
+Mem:             967         206         549           4         237         761
+Swap:            483           0         483
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/vdb1       2.0G  1.3G  677M  65% /
+110
+  UNIT LOAD ACTIVE SUB DESCRIPTION
+
+0 loaded units listed.
+active
+active
+active
+active
+SESSION  UID USER   SEAT  LEADER CLASS   TTY     IDLE SINCE
+      1 1001 player seat0 437    user    [0;38:5:245m-       no   [0;38:5:245m-    
+      2 1001 player [0;38:5:245m-     448    manager [0;38:5:245m-       no   [0;38:5:245m-    
+      3 1000 quark  [0;38:5:245m-     414    user    ttyAMA0 no   [0;38:5:245m-    
+      4 1000 quark  [0;38:5:245m-     507    manager [0;38:5:245m-       no   [0;38:5:245m-    
+
+4 sessions listed.
+Q-DONE
+quark@mclos:~$ game(){ sudo -u player env DISPLAY=:0 XAUTHORITY=/home/player/.Xauthority XDG_RUNTIME_DIR=/run/user/1001 "$@"; }; game xrandr | head -4; sudo tail -20 /home/player/mclos.log; sudo tail -15 /home/player/.xsession-errors; game cat /run/user/1001/renderer; game xdotool search --onlyvisible --name MCLOS getwindowgeometry; echo Q-$(echo DONE)
+Screen 0: minimum 320 x 200, current 480 x 270, maximum 8192 x 8192
+Virtual-1 connected primary 480x270+0+0 (normal left inverted right x axis y axis) 121mm x 68mm
+   480x270       74.95*+
+   5120x2160     50.00  
+dbus-update-activation-environment: setting HOME=/home/player
+dbus-update-activation-environment: setting DESKTOP_SESSION=mclos
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1001/bus
+dbus-update-activation-environment: setting LOGNAME=player
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1001
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting LANG=C.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=mclos
+dbus-update-activation-environment: setting XAUTHORITY=/home/player/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm/data/player
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting GDMSESSION=mclos
+dbus-update-activation-environment: setting PWD=/home/player
+cat: /run/user/1001/renderer: No such file or directory
+Q-DONE
+sleep 12; game xwininfo -root -tree | head -28; ps -eo comm | grep -E "xterm|xfwm|python"; sudo tail -20 /home/player/mclos.log; sudo tail -8 /home/player/.xsession-errors; free -m; echo Q-$(echo DONE)
+quark@mclos:~$ sleep 12; game xwininfo -root -tree | head -28; ps -eo comm | grep -E "xterm|xfwm|python"; sudo tail -20 /home/player/mclos.log; sudo tail -8 /home/player/.xsession-errors; free -m; echo Q-$(echo DONE)
+
+xwininfo: Window id: 0x21d (the root window) (has no name)
+
+  Root window id: 0x21d (the root window) (has no name)
+  Parent window id: 0x0 (none)
+     10 children:
+     0x401954 (has no name): ()  480x270+0+0  +0+0
+     0x4018ee (has no name): ()  480x270+0+0  +0+0
+        16 children:
+        0x80000e "MCLOS": ("xterm" "XTerm")  480x270+0+0  +0+0
+           1 child:
+           0x80001e (has no name): ()  480x270+0+0  +0+0
+        0x4018fd (has no name): ()  21x29+459+-5  +459+-5
+        0x4018fc (has no name): ()  21x29+436+-5  +436+-5
+        0x4018fb (has no name): ()  21x29+413+-5  +413+-5
+        0x4018fa (has no name): ()  21x29+390+-5  +390+-5
+        0x4018f9 (has no name): ()  1x1+0+0  +0+0
+        0x4018f8 (has no name): ()  22x29+0+-5  +0+-5
+        0x4018f7 (has no name): ()  1x1+0+0  +0+0
+        0x4018f6 (has no name): ()  480x29+0+-5  +0+-5
+        0x4018f5 (has no name): ()  1x1+0+0  +0+0
+        0x4018f4 (has no name): ()  1x1+0+0  +0+0
+        0x4018f3 (has no name): ()  1x1+0+0  +0+0
+        0x4018f2 (has no name): ()  1x1+0+0  +0+0
+        0x4018f1 (has no name): ()  1x1+0+0  +0+0
+        0x4018f0 (has no name): ()  1x1+0+0  +0+0
+        0x4018ef (has no name): ()  1x1+0+0  +0+0
+     0x40003d (has no name): ()  1x1+-1+-1  +-1+-1
+python3
+xterm
+xfwm4
+python3
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+dbus-update-activation-environment: setting DISPLAY=:0
+dbus-update-activation-environment: setting LANG=C.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=mclos
+dbus-update-activation-environment: setting XAUTHORITY=/home/player/.Xauthority
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm/data/player
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting GDMSESSION=mclos
+dbus-update-activation-environment: setting PWD=/home/player
+               total        used        free      shared  buff/cache   available
+Mem:             967         193         536           4         264         773
+Swap:            483           0         483
+Q-DONE
+quark@mclos:~$ game /usr/local/sbin/atom-mirror --preview > /tmp/home.ppm; game nmcli general permissions; systemctl is-active mclos-tune; cat /sys/block/zram0/comp_algorithm; echo Q-$(echo DONE)
+PERMISSION                                                        VALUE 
+org.freedesktop.NetworkManager.checkpoint-rollback                auth  
+org.freedesktop.NetworkManager.enable-disable-connectivity-check  no    
+org.freedesktop.NetworkManager.enable-disable-network             no    
+org.freedesktop.NetworkManager.enable-disable-statistics          no    
+org.freedesktop.NetworkManager.enable-disable-wifi                no    
+org.freedesktop.NetworkManager.enable-disable-wimax               no    
+org.freedesktop.NetworkManager.enable-disable-wwan                no    
+org.freedesktop.NetworkManager.network-control                    auth  
+org.freedesktop.NetworkManager.reload                             auth  
+org.freedesktop.NetworkManager.settings.modify.global-dns         auth  
+org.freedesktop.NetworkManager.settings.modify.hostname           auth  
+org.freedesktop.NetworkManager.settings.modify.own                auth  
+org.freedesktop.NetworkManager.settings.modify.system             auth  
+org.freedesktop.NetworkManager.sleep-wake                         no    
+org.freedesktop.NetworkManager.wifi.scan                          auth  
+org.freedesktop.NetworkManager.wifi.share.open                    no    
+org.freedesktop.NetworkManager.wifi.share.protected               no    
+active
+[lz4] lz4hc zstd deflate 
+Q-DONE
+sudo mount LABEL=mctest /mnt; sudo cp -a /mnt/.minecraft /home/player/; sudo chown -R player:player /home/player; sudo umount /mnt; game touch /home/player/.mclos/1.8.9.installed; cd /tmp; echo Q-$(echo DONE)
+quark@mclos:~$ sudo mount LABEL=mctest /mnt; sudo cp -a /mnt/.minecraft /home/player/; sudo chown -R player:player /home/player; sudo umount /mnt; game touch /home/player/.mclos/1.8.9.installed; cd /tmp; echo Q-$(echo DONE)
+[   73.466065] EXT4-fs (vda): mounted filesystem 0b86bf33-f7b1-414f-8f2b-4169f3a0d611 r/w with ordered data mode. Quota mode: none.
+[   75.953795] EXT4-fs (vda): unmounting filesystem 0b86bf33-f7b1-414f-8f2b-4169f3a0d611.
+Q-DONE
+game xdotool key v; sleep 2; echo Q-$(echo DONE)
+quark@mclos:/tmp$ game xdotool key v; sleep 2; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool key Escape plus minus o; sleep 1; game xdotool key ctrl+u; game xdotool type MCLOSTest; game xdotool key Return; sleep 2; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool key F12; sleep 2; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool key F12 p; sleep 3; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ sudo tail -4 /home/player/mclos.log; game xdotool search --onlyvisible --name Minecraft getwindowgeometry; free -m; sudo test -s /run/user/1001/game.fps && echo FPS-UP; echo Q-$(echo DONE)
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+               total        used        free      shared  buff/cache   available
+Mem:             967         265         387           4         342         702
+Swap:            483           0         483
+Q-DONE
+quark@mclos:/tmp$ sudo tail -4 /home/player/mclos.log; game xdotool search --onlyvisible --name Minecraft getwindowgeometry; free -m; sudo test -s /run/user/1001/game.fps && echo FPS-UP; echo Q-$(echo DONE)
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+               total        used        free      shared  buff/cache   available
+Mem:             967         295         349           4         350         672
+Swap:            483           0         483
+Q-DONE
+quark@mclos:/tmp$ sudo tail -4 /home/player/mclos.log; game xdotool search --onlyvisible --name Minecraft getwindowgeometry; free -m; sudo test -s /run/user/1001/game.fps && echo FPS-UP; echo Q-$(echo DONE)
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+               total        used        free      shared  buff/cache   available
+Mem:             967         306         339           4         350         661
+Swap:            483           0         483
+Q-DONE
+quark@mclos:/tmp$ sudo tail -4 /home/player/mclos.log; game xdotool search --onlyvisible --name Minecraft getwindowgeometry; free -m; sudo test -s /run/user/1001/game.fps && echo FPS-UP; echo Q-$(echo DONE)
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+Window 14680066
+  Position: 24,15 (screen: 0)
+  Geometry: 432x240
+               total        used        free      shared  buff/cache   available
+Mem:             967         384         249           5         362         583
+Swap:            483           0         483
+FPS-UP
+Q-DONE
+quark@mclos:/tmp$ game xdotool keydown F11; sleep .4; game xdotool keyup F11; sleep 7; game xdotool search --onlyvisible --name Minecraft getwindowgeometry; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+Window 14680066
+  Position: 24,15 (screen: 0)
+  Geometry: 432x240
+1Q-DONE
+quark@mclos:/tmp$ game xdotool keydown F12; sleep .3; game xdotool keyup F12; sleep 3; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool keydown F12; sleep .3; game xdotool keyup F12; sleep 3; sudo tail -12 /home/player/mclos.log; echo Q-$(echo DONE)
+[  190.357279] hrtimer: interrupt took 8010384 ns
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+Q-DONE
+quark@mclos:/tmp$ game xdotool keydown F11; sleep .4; game xdotool keyup F11; sleep 6; echo Q-$(echo DONE)
+Q-DONE
+game xdotool mousemove 230 131; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+quark@mclos:/tmp$ game xdotool mousemove 230 131; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool mousemove 315 214; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool mousemove 240 212; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+Q-DONE
+game xdotool mousemove 322 124; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+quark@mclos:/tmp$ game xdotool mousemove 322 124; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool mousemove 160 126; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ game xdotool mousemove 157 237; sleep .6; game xdotool click 1; sleep 4; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:16] [Client thread/INFO]: Stopping!
+[19:00:16] [Client thread/INFO]: SoundSystem shutting down...
+[19:00:16] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
+               total        used        free      shared  buff/cache   available
+Mem:             967         167         454           4         373         800
+Swap:            483           0         483
+cat: /run/user/1001/game.fps: No such file or directory
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:16] [Client thread/INFO]: Stopping!
+[19:00:16] [Client thread/INFO]: SoundSystem shutting down...
+[19:00:16] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
+               total        used        free      shared  buff/cache   available
+Mem:             967         195         426           4         373         772
+Swap:            483           0         483
+cat: /run/user/1001/game.fps: No such file or directory
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:07] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[19:00:16] [Client thread/INFO]: Stopping!
+[19:00:16] [Client thread/INFO]: SoundSystem shutting down...
+[19:00:16] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
+               total        used        free      shared  buff/cache   available
+Mem:             967         260         362           4         373         707
+Swap:            483           0         483
+cat: /run/user/1001/game.fps: No such file or directory
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:49] [Client thread/INFO]: Setting user: MCLOSTest
+[19:00:49] [Client thread/INFO]: (Session ID is token::173aeac28ebb372d954a93ec4ed908cd)
+               total        used        free      shared  buff/cache   available
+Mem:             967         289         332           4         373         678
+Swap:            483           0         483
+cat: /run/user/1001/game.fps: No such file or directory
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:49] [Client thread/INFO]: Setting user: MCLOSTest
+[19:00:49] [Client thread/INFO]: (Session ID is token::173aeac28ebb372d954a93ec4ed908cd)
+               total        used        free      shared  buff/cache   available
+Mem:             967         293         328           4         373         674
+Swap:            483           0         483
+cat: /run/user/1001/game.fps: No such file or directory
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:49] [Client thread/INFO]: Setting user: MCLOSTest
+[19:00:49] [Client thread/INFO]: (Session ID is token::173aeac28ebb372d954a93ec4ed908cd)
+               total        used        free      shared  buff/cache   available
+Mem:             967         306         315           4         373         661
+Swap:            483           0         483
+cat: /run/user/1001/game.fps: No such file or directory
+Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:00:49] [Client thread/INFO]: Setting user: MCLOSTest
+[19:00:49] [Client thread/INFO]: (Session ID is token::173aeac28ebb372d954a93ec4ed908cd)
+[19:01:15] [Client thread/INFO]: LWJGL Version: 2.9.4
+               total        used        free      shared  buff/cache   available
+Mem:             967         373         249           5         374         594
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/WARN]: ERROR MESSAGE:
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+               total        used        free      shared  buff/cache   available
+Mem:             967         417         204           5         374         549
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         476         145           5         374         491
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         529          92           5         374         438
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         539          82           5         374         428
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         526          95           5         374         441
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         521         100           5         374         446
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         528          93           5         374         439
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         530          91           5         374         437
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         525          96           5         374         442
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ game xdotool getmouselocation; game xdotool mousemove 230 131; sleep 1; game xdotool mousedown 1; sleep .5; game xdotool mouseup 1
+x:157 y:237 screen:0 window:14680066
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         540          81           5         374         427
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         533          88           5         374         434
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         517         104           5         374         450
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         530          91           5         374         437
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ game xdotool getmouselocation; game xdotool mousemove 230 131; sleep 1; game xdotool click --repeat 4 --delay 480 1
+x:230 y:131 screen:0 window:14680066
+sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+quark@mclos:/tmp$ 
+quark@mclos:/tmp$ game xdotool getmouselocation; game xdotool getactivewindow getwindowname
+x:230 y:131 screen:0 window:14680066
+Minecraft 1.8.9
+quark@mclos:/tmp$ 
+t/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-DONE; game xdotool mouseup 1; game xdotool click 1
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-DONE; game xdotool mouseup 1; game xdotool click 1
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         537          84           5         374         430
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         537          84           5         374         430
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         535          86           5         374         431
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         537          84           5         374         430
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ game xdotool mousemove 227 135 click 1
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         535          87           5         374         432
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         528          93           5         374         439
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         529          92           5         374         438
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ game xdotool click --repeat 36 --delay 90 1
+sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         540          81           5         374         426
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         554          67           5         374         413
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ game xdotool keydown F11; sleep .3; game xdotool keyup F11
+sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         538          83           5         374         429
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         535          86           5         374         432
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         535          86           5         374         432
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         528          93           5         374         439
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         519         101           5         374         447
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         530          91           5         374         437
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         533          88           5         374         434
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         529          92           5         374         438
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         526          95           5         374         441
+Swap:            483           0         483
+0Q-DONE
+quark@mclos:/tmp$ sudo tail -6 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; sudo cat /run/user/1001/game.fps; echo Q-$(echo DONE)
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         533          88           5         374         434
+Swap:            483           0         483
+1Q-DONE
+quark@mclos:/tmp$ game xdotool keydown F10; sleep .35; game xdotool keyup F10; sleep 6; game xdotool mousemove 95 130; sleep 2; game xdotool getmouselocation; free -m; echo Q-$(echo DONE)
+x:95 y:130 screen:0 window:14680066
+               total        used        free      shared  buff/cache   available
+Mem:             967         531          90           5         374         436
+Swap:            483           0         483
+Q-DONE
+quark@mclos:/tmp$ game xdotool mousemove 236 205; sleep .6; game xdotool click 1; sleep 9; echo Q-$(echo DONE)
+Q-DONE
+quark@mclos:/tmp$ sudo tail -12 /home/player/.minecraft/instances/1.8.9/logs/latest.log; free -m; echo Q-$(echo DONE)
+[19:01:25] [Thread-5/INFO]: org.lwjgl.openal.AL.create(AL.java:206)
+[19:01:25] [Thread-5/INFO]: paulscode.sound.libraries.LibraryLWJGLOpenAL.init(LibraryLWJGLOpenAL.java:164)
+[19:01:25] [Thread-5/INFO]: paulscode.sound.SoundSystem.CommandNewLibrary(SoundSystem.java:1576)
+[19:01:25] [Thread-5/INFO]: paulscode.sound.SoundSystem.CommandQueue(SoundSystem.java:2572)
+[19:01:25] [Thread-5/INFO]: paulscode.sound.CommandThread.run(CommandThread.java:121)
+[19:01:25] [Sound Library Loader/WARN]: ERROR MESSAGE:
+[19:01:25] [Sound Library Loader/INFO]: Could not locate OpenAL library.
+[19:01:25] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[19:01:25] [Thread-7/INFO]: Switching to No Sound
+[19:01:25] [Thread-7/INFO]: (Silent Mode)
+[19:01:25] [Sound Library Loader/INFO]: Sound engine started
+[19:01:34] [Client thread/INFO]: Created: 512x512 textures-atlas
+               total        used        free      shared  buff/cache   available
+Mem:             967         532          89           5         374         435
+Swap:            483           0         483
+Q-DONE
+quark@mclos:/tmp$ sudo journalctl -b -p err --no-pager | tail -25; sudo tail -20 /home/player/mclos.log; game /usr/local/sbin/atom-mirror --preview | wc -c; echo Q-$(echo DONE)
+-- No entries --
+
+(xfwm4:508): xfwm4-WARNING **: 18:56:34.930: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+97215
+Q-DONE
